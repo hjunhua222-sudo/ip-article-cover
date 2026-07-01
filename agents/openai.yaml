@@ -1,0 +1,4 @@
+interface:
+  display_name: "IP文章封面"
+  short_description: "把文章自动转成个人IP风格公众号封面brief和生图提示词。"
+  default_prompt: "把这篇文章做成个人IP公众号封面。"
